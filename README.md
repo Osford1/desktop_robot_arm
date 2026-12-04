@@ -95,8 +95,77 @@ Worked on the bench: all four axes move, `ALL` and per-joint commands both work,
 No limits, no homing, no feedback — the drivers are open-loop, so the arm only knows where it is
 because it started somewhere known. Treat any published angle as relative to the power-on position.
 
-<!-- TODO(owner): no photo or wiring diagram of the arm in the repo. Add one to docs/screenshots/ and
-reference it here. A pin map photo over the CNC shield would help most. -->
+## Pictures
+
+Arm V1 on the bench, in motion (slide 7, *Desktop Robot Arm V1 in Motion*):
+
+![Desktop robot arm V1 in motion](docs/images/arm-v1-in-motion.jpg)
+
+The gearboxes are from slide 5, *Gearbox Design Philosophy* — three designs, each printed and driven
+before the arm was built. GitHub cannot play an `.mp4` out of a repo, so each clip below is a GIF
+preview first and the link to the file second.
+
+![Gearbox assembly, black housing](docs/images/gearbox-black-assembly.gif)
+*Black housing, four brass inserts, wiring.*
+[video: gearbox-black-assembly.mp4](docs/videos/gearbox-black-assembly.mp4)
+
+![Gearbox on the bench, driven](docs/images/gearbox-bench-run.gif)
+*Purple gearbox on the test bench, wired to the driver and a display.*
+[video: gearbox-bench-run.mp4](docs/videos/gearbox-bench-run.mp4)
+
+![Gearbox, purple output hub](docs/images/gearbox-purple-assembly.gif)
+*Output hub and four mounting screws.*
+[video: gearbox-purple-assembly.mp4](docs/videos/gearbox-purple-assembly.mp4)
+
+![Gearbox output face](docs/images/gearbox-output-face-demo.gif)
+*Output face and square key, wiring below.*
+[video: gearbox-output-face-demo.mp4](docs/videos/gearbox-output-face-demo.mp4)
+
+![Purple ring gear, hand held](docs/images/gearbox-purple-ring-handheld.gif)
+*Purple ring gear, held.*
+[video: gearbox-purple-ring-handheld.mp4](docs/videos/gearbox-purple-ring-handheld.mp4)
+
+![Beige ring gear, hand held](docs/images/gearbox-beige-ring-handheld.gif)
+*Beige ring with internal teeth, held.*
+[video: gearbox-beige-ring-handheld.mp4](docs/videos/gearbox-beige-ring-handheld.mp4)
+
+![Gripper, bench test](docs/images/gripper-demo.gif)
+*Gripper on the arm, bench test.*
+[video: gripper-demo.mp4](docs/videos/gripper-demo.mp4)
+
+![Arm V1 moving](docs/images/arm-v1-motion.gif)
+*Arm V1, bench clip.*
+[video: arm-v1-motion.mp4](docs/videos/arm-v1-motion.mp4)
+
+Still frames of the same designs:
+
+![Spur planetary, section](docs/images/gearbox-spur-planetary-section.png)
+*Spur gear planetary, 25:1 — two-phase planetary using standard spur gears for speed reduction and
+torque multiplication.*
+
+![Planetary stack, section](docs/images/gearbox-planetary-section.png)
+*Planetary stage package in a shorter, pedestal-mounted housing, cut open.*
+
+![Cycloidal disc profile](docs/images/cycloidal-disc-profile.png)
+*Cycloidal drive — the disc profile. A cycloidal disc gives high reduction in a compact form.*
+
+![Cycloidal pin carrier](docs/images/cycloidal-pin-carrier.png)
+*Cycloidal pin carrier, printed, with a bearing in the centre.*
+
+![Printed gearbox, assembled](docs/images/gearbox-assembled-in-hand.png)
+*Printed gearbox, assembled, in hand — the outer rim carries the tooth profile.*
+
+![Gearbox on the bench](docs/images/gearbox-bench-test.png)
+*Gearbox wired to the driver and a display.*
+
+![Gearbox, top view](docs/images/gearbox-top-view.png)
+*Output hub and mounting screws, top view.*
+
+![Gearbox, ring gear end](docs/images/gearbox-ring-gear-end.png)
+*Ring gear end: internal teeth, carrier and brass inserts.*
+
+![Gearbox output flange](docs/images/gearbox-output-flange.png)
+*Output flange with the square key.*
 
 ## Credits
 
