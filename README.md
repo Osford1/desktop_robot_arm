@@ -4,7 +4,10 @@
 angle per joint and it moves there with acceleration-limited motion while the other joints keep
 running — no blocking `delay()` in the motion path.
 
-Firmware sketch, not a library: one file, Arduino UNO, CNC Shield V3, AccelStepper.
+Firmware sketch, not a library: one file, Arduino UNO, CNC Shield V3, AccelStepper. The repo also holds
+the arm's CAD (STEP, printed-part STLs, draft BOM) and clips of the gearboxes it uses.
+
+![Arm V1 moving](docs/images/arm-v1-motion.gif)
 
 ## Commands
 
@@ -20,7 +23,9 @@ Open the serial monitor at **115200 baud** and type one line per command:
 | `GOTO <steps>` | gripper move to an **absolute** step position |
 | `GINV 0\|1` | invert the gripper direction in software, for when the gripper is assembled mirrored |
 
-Joint angles are converted to steps with the joint's gear ratio; negative angles are accepted.
+Joint angles are whole degrees (the parser uses `strtol`, so `J1 12.5` becomes 12°) and are converted
+to steps with the joint's gear ratio; negative angles are accepted. Angles are absolute from the
+power-on position. Every line received is echoed back as `RX: [...]`.
 
 ## CAD
 
@@ -66,7 +71,8 @@ Exported from Fusion; units are millimetres.
   move to finish.
 - **Acceleration-limited**: each motor has its own max speed and acceleration, so a joint does not start
   at full speed.
-- **Enable pin** is driven in software so the drivers can be released when idle.
+- **Enable pin**: `setup()` drives `EN` to enable all four drivers and the sketch never releases them,
+  so the motors stay energised (and warm) while powered.
 
 ## Knobs
 
@@ -80,14 +86,41 @@ Exported from Fusion; units are millimetres.
 | `X_STEP`/`X_DIR` … | `joint_control.c` | see pin map | pin assignments |
 | `EN_ACTIVE_LOW` | `joint_control.c` | `true` | most CNC shields are active low |
 
-## Run it
+## Software requirements
 
-1. Open `Joint_control/joint_control.c` in the Arduino IDE (as a `.ino` sketch — see the note below).
-2. Select Arduino UNO and the right port, upload.
-3. Open the serial monitor, set **115200 baud**, and type a command.
+- Arduino IDE (or `arduino-cli`) with the Arduino AVR boards core for the UNO
+- The **AccelStepper** library by Mike McCauley (Library Manager → search "AccelStepper")
 
-> The file is `.c`, but the Arduino IDE only builds `.ino` sketches. Copy or rename it to
-> `joint_control.ino` in a folder of the same name before opening it.
+## Installation and upload
+
+The file is `.c`, but the Arduino IDE only builds `.ino` sketches, so copy it into a sketch folder of
+the same name first:
+
+```bash
+git clone https://github.com/Osford1/desktop_robot_arm.git
+mkdir joint_control
+cp desktop_robot_arm/Joint_control/joint_control.c joint_control/joint_control.ino
+```
+
+1. Open `joint_control/joint_control.ino` in the Arduino IDE.
+2. Install AccelStepper if you have not already.
+3. Select **Arduino UNO** and the right port, then upload.
+4. Set the CNC shield's microstepping jumpers to 1/8, or change `MICROSTEPS` to match.
+5. Open the serial monitor, set **115200 baud** and line ending **Newline** (the parser acts on `
+`),
+   and type a command. The board prints `Controller is ready!` and the command list on reset.
+
+## Project structure
+
+```text
+Joint_control/joint_control.c   the firmware (rename to .ino to build, see above)
+cad/
+  desktop-robot-arm.step        full arm assembly, base to gripper
+  gearboxes/                    the three gearbox designs as separate STEP files
+  stl/                          printed parts; sizes in stl/parts.csv
+  BOM.md                        draft bill of materials (items marked CHECK still to confirm)
+docs/images/, docs/videos/      photos, renders, GIF previews and the original clips
+```
 
 ## Troubleshooting (errors I actually hit)
 
@@ -108,6 +141,16 @@ Worked on the bench: all four axes move, `ALL` and per-joint commands both work,
 No limits, no homing, no feedback — the drivers are open-loop, so the arm only knows where it is
 because it started somewhere known. Treat any published angle as relative to the power-on position.
 
+Known limitations, from reading the code:
+
+- No soft limits, no homing, no position feedback.
+- Joint angles are integers only (see Commands).
+- `MAX_SPEED_1..3` is 8000 steps/s. AccelStepper's own documentation puts the practical ceiling at
+  about 4000 steps/s on a 16 MHz board, shared across all motors, so the joints will not reach the
+  configured top speed.
+- The firmware has not been compiled as part of this cleanup (no Arduino toolchain on the machine
+  that did it); it is unchanged from the version that ran on the bench.
+
 ## Pictures
 
 Arm V1 on the bench, in motion:
@@ -124,17 +167,18 @@ before the arm was built.
 ![Gearbox on the bench, driven](docs/images/gearbox-bench-run.gif)
 *25:1 2 phase spur geared planetary gearbox*
 [video: gearbox-bench-run.mp4](docs/videos/gearbox-bench-run.mp4)
+
 ![Purple ring gear, hand held](docs/images/gearbox-purple-ring-handheld.gif)
 *25:1 2 phase spur gear planetary gearbox*
 [video: gearbox-purple-ring-handheld.mp4](docs/videos/gearbox-purple-ring-handheld.mp4)
 
 
 ![Gearbox, purple output hub](docs/images/gearbox-purple-assembly.gif)
-*10: 1 single phase cycloidal planetary gearbox*
+*10:1 single phase cycloidal planetary gearbox*
 [video: gearbox-purple-assembly.mp4](docs/videos/gearbox-purple-assembly.mp4)
 
 ![Gearbox output face](docs/images/gearbox-output-face-demo.gif)
-*20:1 cycloidal Drive*
+*20:1 cycloidal drive*
 [video: gearbox-output-face-demo.mp4](docs/videos/gearbox-output-face-demo.mp4)
 
 
@@ -146,13 +190,11 @@ before the arm was built.
 *Gripper on the arm, bench test.*
 [video: gripper-demo.mp4](docs/videos/gripper-demo.mp4)
 
-![Arm V1 moving](docs/images/arm-v1-motion.gif)
-*Arm V1, bench clip.*
-[video: arm-v1-motion.mp4](docs/videos/arm-v1-motion.mp4)
+[Video: arm-v1-motion.mp4](docs/videos/arm-v1-motion.mp4) (the arm clip at the top of this page).
 
 ## Credits
 
 AccelStepper by Mike McCauley (see [AccelStepper](https://www.airspayce.com/mikem/arduino/AccelStepper/)).
 CNC Shield V3 pin conventions follow the common Arduino CNC shield layout.
 
-MIT — see `LICENSE`.
+MIT, see `LICENSE`.
