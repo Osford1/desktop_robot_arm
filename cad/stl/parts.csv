@@ -1,0 +1,61 @@
+stl_file,component,body,volume_cm3,size_x_mm,size_y_mm,size_z_mm
+Planet_Gear_2_(1).stl,Planet Gear 2 (1),Planet Gear 1,4.61,38.4,38.4,5.0
+casing_cap.stl,casing cap,casing cap,37.11,95.0,95.0,7.0
+Sun_gear_1_(1).stl,Sun gear 1 (1),Sun gear 1,0.24,10.3,10.3,5.0
+Planet_Gear_1_(1).stl,Planet Gear 1 (1),Planet Gear 1,4.61,38.4,38.4,5.0
+phase_1_bottom_connector.stl,phase 1 bottom connector,phase 1 bottom connector,36.84,70.0,70.0,23.0
+dowel_2.stl,dowel 2,dowel 2,0.47,5.0,5.0,24.0
+Nema_17_connector.stl,Nema 17 connector,Nema 17 connector,41.69,70.0,70.0,9.0
+dowel_3.stl,dowel 3,dowel 3,0.47,5.0,5.0,24.0
+Phase_1_top_connector.stl,Phase 1 top connector,Phase 1 top connector,27.03,70.0,70.0,29.0
+dowel_1.stl,dowel 1,dowel 1,0.47,5.0,5.0,24.0
+phase_2_bottom_connector.stl,phase 2 bottom connector,phase 2 bottom connector,33.96,70.0,70.0,23.0
+Phase_1_top_connector_(1).stl,Phase 1 top connector (1),Phase 1 top connector (1),30.49,70.0,70.0,22.0
+planet_gear_(24)_1.stl,planet gear (24) 1,planet gear (24) 1,2.03,27.2,27.2,5.0
+Ring_gear_(wall)___Ring_gear_(wall).stl,Ring gear (wall),Ring gear (wall) ,80.42,70.0,70.0,42.0
+Ring_gear_(wall)___Body2.stl,Ring gear (wall),Body2,1.10,10.0,10.0,23.0
+planet_gear_(24)_2.stl,planet gear (24) 2,planet gear (24) 2,2.03,27.3,27.3,5.0
+sun_gear_(6).stl,sun gear (6),sun gear (6),0.14,7.4,7.6,5.0
+Sun_gear_1.stl,Sun gear 1,Sun gear 1,0.31,10.3,10.3,5.0
+Planet_Gear_3.stl,Planet Gear 3,Planet Gear 1,4.61,38.4,38.4,5.0
+Planet_Gear_3_(1).stl,Planet Gear 3 (1),Planet Gear 1,4.61,38.4,38.4,5.0
+Planet_Gear_1.stl,Planet Gear 1,Planet Gear 1,4.61,38.4,38.4,5.0
+Wall.stl,Wall,Wall,108.46,95.0,95.0,63.0
+Planet_Gear_2.stl,Planet Gear 2,Planet Gear 1,4.61,38.4,38.4,5.0
+2_phase_cycloidal_planetary.stl,2 phase cycloidal planetary,Wall Ring gear,27.60,85.0,85.0,5.0
+gear1_(1).stl,gear1 (1),gear1,17.63,76.1,76.1,7.0
+Output_conector_(1).stl,Output conector (1),Output conector,14.42,70.0,70.0,7.0
+input2_(1).stl,input2 (1),input2,6.52,35.2,35.2,7.0
+connector_to_nema_(1).stl,connector to nema  (1),connector to nema ,41.69,70.0,70.0,9.0
+input1_(1).stl,input1 (1),input1,13.28,35.3,35.3,14.0
+Main_case_(1).stl,Main case (1),Main case,86.41,95.0,95.0,30.0
+Spur_Gear_(80_teeth).stl,Spur Gear (80 teeth),Body1,25.05,82.0,82.0,5.0
+Bottom_Connector_phase_1.stl,Bottom Connector phase 1,Bottom Connector phase 1,32.06,70.0,70.0,9.0
+Phase_1_ring_gear.stl,Phase 1 ring gear,Phase 1 ring gear,116.80,91.0,91.0,63.0
+Top_Connector_phase_1.stl,Top Connector phase 1,Top Connector phase 1,26.40,70.0,70.0,33.0
+Bottom_Connector_phase_2.stl,Bottom Connector phase 2,Bottom Connector phase 2,32.06,70.0,70.0,9.0
+Top_Connector_phase_2.stl,Top Connector phase 2,Top Connector phase 2,32.07,70.0,70.0,33.0
+Cap.stl,Cap,Cap,33.08,91.0,91.0,7.0
+dowel_1_(1).stl,dowel 1 (1),dowel 1 (1),0.47,5.0,5.0,24.0
+dowel_3_(1).stl,dowel 3 (1),dowel 3 (1),0.47,5.0,5.0,24.0
+input_shaft.stl,input shaft,input shaft,0.87,10.0,10.0,19.0
+dowel_2_(1).stl,dowel 2 (1),dowel 2 (1),0.47,5.0,5.0,24.0
+Component11.stl,Component11,Body1,0.79,10.0,8.0,19.0
+Part_4.stl,Part 4,Part 4,155.02,62.5,80.0,222.5
+Phase_2_sun_gear.stl,Phase 2 sun gear,Body1,0.67,18.0,18.0,5.0
+Spur_Gear_(32_teeth).stl,Spur Gear (32 teeth),Body1,3.30,34.0,34.0,5.0
+Bottom_Connector.stl,Bottom Connector,Bottom Connector,17.23,52.0,52.0,9.0
+Cap_2.stl,Cap,Cap,34.31,70.0,70.0,15.5
+planet_gear_(24)_3.stl,planet gear (24) 3,planet gear (24) 3,2.03,27.3,27.3,5.0
+Top_connector.stl,Top connector,Top connector,16.74,52.0,52.0,32.0
+cap.stl,cap,cap,22.67,5.0,105.0,105.0
+casing.stl,casing,casing,132.35,56.0,105.0,125.5
+Connectors__Body19.stl,Connectors,Body19,22.96,70.0,8.0,41.0
+Connectors__End_effector_structure.stl,Connectors,End effector structure,34.33,13.5,41.8,135.9
+Connectors__Stabilitzer.stl,Connectors,Stabilitzer,444.59,200.0,200.0,122.0
+Connectors__New_cap.stl,Connectors,New cap,35.68,21.0,105.0,105.0
+gear2_(have_yet_to_work).stl,gear2 (have yet to work),gear2 (have yet to work) ,17.55,76.4,76.4,7.0
+input3(with_gear_two)_(1).stl,input3(with gear two) (1),input3(with gear two),6.07,35.2,35.2,7.0
+Top_casing_(1).stl,Top casing (1),Top casing,49.79,95.0,95.0,11.2
+Nema_connector.stl,Nema connector,Body1,41.69,70.0,70.0,9.0
+output_shaft_(1).stl,output shaft (1),output shaft,21.93,70.0,70.0,21.0

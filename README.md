@@ -22,6 +22,19 @@ Open the serial monitor at **115200 baud** and type one line per command:
 
 Joint angles are converted to steps with the joint's gear ratio; negative angles are accepted.
 
+## CAD
+
+![Desktop robot arm, CAD](docs/images/desktop-robot-arm-cad.png)
+
+| File | What it is |
+| --- | --- |
+| `cad/desktop-robot-arm.step` | Full arm assembly, base to gripper |
+| `cad/gearboxes/` | The gearbox designs on their own: two-phase cycloidal planetary v1 and v2, cycloidal planetary 10:1 |
+| `cad/stl/` | Printed parts; sizes in `cad/stl/parts.csv`. The assembly holds more than one gearbox version, so not every part is needed for one build |
+| `cad/BOM.md` | Printed and bought parts (draft: items marked CHECK still to confirm) |
+
+Exported from Fusion; units are millimetres.
+
 ## Hardware
 
 | Item | What I used |
