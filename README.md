@@ -108,8 +108,47 @@ Worked on the bench: all four axes move, `ALL` and per-joint commands both work,
 No limits, no homing, no feedback — the drivers are open-loop, so the arm only knows where it is
 because it started somewhere known. Treat any published angle as relative to the power-on position.
 
-<!-- TODO(owner): no photo or wiring diagram of the arm in the repo. Add one to docs/screenshots/ and
-reference it here. A pin map photo over the CNC shield would help most. -->
+## Pictures
+
+Arm V1 on the bench, in motion:
+
+![Desktop robot arm V1 in motion](docs/images/arm-v1-in-motion.jpg)
+
+The gearboxes are composed of three designs, each printed and driven
+before the arm was built.
+
+![Gearbox assembly, black housing](docs/images/gearbox-black-assembly.gif)
+*100:1 2 phase cycloidal planetary gearbox*
+[video: gearbox-black-assembly.mp4](docs/videos/gearbox-black-assembly.mp4)
+
+![Gearbox on the bench, driven](docs/images/gearbox-bench-run.gif)
+*25:1 2 phase spur geared planetary gearbox*
+[video: gearbox-bench-run.mp4](docs/videos/gearbox-bench-run.mp4)
+![Purple ring gear, hand held](docs/images/gearbox-purple-ring-handheld.gif)
+*25:1 2 phase spur gear planetary gearbox*
+[video: gearbox-purple-ring-handheld.mp4](docs/videos/gearbox-purple-ring-handheld.mp4)
+
+
+![Gearbox, purple output hub](docs/images/gearbox-purple-assembly.gif)
+*10: 1 single phase cycloidal planetary gearbox*
+[video: gearbox-purple-assembly.mp4](docs/videos/gearbox-purple-assembly.mp4)
+
+![Gearbox output face](docs/images/gearbox-output-face-demo.gif)
+*20:1 cycloidal Drive*
+[video: gearbox-output-face-demo.mp4](docs/videos/gearbox-output-face-demo.mp4)
+
+
+![Beige ring gear, hand held](docs/images/gearbox-beige-ring-handheld.gif)
+*20:1 cycloidal drive with the cap open*
+[video: gearbox-beige-ring-handheld.mp4](docs/videos/gearbox-beige-ring-handheld.mp4)
+
+![Gripper, bench test](docs/images/gripper-demo.gif)
+*Gripper on the arm, bench test.*
+[video: gripper-demo.mp4](docs/videos/gripper-demo.mp4)
+
+![Arm V1 moving](docs/images/arm-v1-motion.gif)
+*Arm V1, bench clip.*
+[video: arm-v1-motion.mp4](docs/videos/arm-v1-motion.mp4)
 
 ## Credits
 
